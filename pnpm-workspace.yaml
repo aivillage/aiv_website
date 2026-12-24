@@ -4,10 +4,15 @@ allowBuilds:
   sharp: true
 autoInstallPeers: false
 overrides:
+  css-select: ^7.0.0
+  css-what: ">=8.1.0"
+  domutils: ">=4.1.0"
   esbuild: 0.28.1
+  katex: ">=0.18.2"
+  semver: ">=7.8.6"
   yaml: ^2.9.0
 peerDependencyRules:
   allowedVersions:
-    "@expressive-code/core": 0.44.0
+    "@expressive-code/core": ^0.44.0
   ignoreMissing:
     - "@astrojs/starlight"
